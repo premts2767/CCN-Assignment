@@ -1,0 +1,433 @@
+K-Shortest Link-Disjoint Paths for All Node Pairs (K=3)
+============================================================
+
+Node 0 (Delhi) to Node 1 (Maharashtra):
+  Path 1 [Cost: 1200]: Node 0(Delhi) -> Node 1(Maharashtra)
+  Path 2 [Cost: 2700]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 1(Maharashtra)
+  Path 3 [Cost: 5600]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 1(Maharashtra)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 2 (Karnataka):
+  Path 1 [Cost: 1700]: Node 0(Delhi) -> Node 2(Karnataka)
+  Path 2 [Cost: 2200]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 2(Karnataka)
+  Path 3 [Cost: 3450]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 2(Karnataka)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 3 (Tamil Nadu):
+  Path 1 [Cost: 2500]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu)
+  Path 2 [Cost: 4300]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal) -> Node 3(Tamil Nadu)
+  Path 3 [Cost: 6800]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar) -> Node 3(Tamil Nadu)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 4 (West Bengal):
+  Path 1 [Cost: 2700]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal)
+  Path 2 [Cost: 3700]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal)
+  Path 3 [Cost: 4100]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 5 (Telangana):
+  Path 1 [Cost: 2300]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana)
+  Path 2 [Cost: 2850]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana)
+  Path 3 [Cost: 5500]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 6 (Gujarat):
+  Path 1 [Cost: 900]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat)
+  Path 2 [Cost: 5500]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal) -> Node 6(Gujarat)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 7 (Rajasthan):
+  Path 1 [Cost: 250]: Node 0(Delhi) -> Node 7(Rajasthan)
+  Path 2 [Cost: 4900]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan)
+  Path 3 [Cost: 6550]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 850]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 4300]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 9 (Punjab):
+  Path 1 [Cost: 1350]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 2 [Cost: 3800]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab)
+  Path 3 [Cost: 9400]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 10 (Bihar):
+  Path 1 [Cost: 4500]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+  Path 2 [Cost: 4800]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 3 [Cost: 6250]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 11 (Kerala):
+  Path 1 [Cost: 3850]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+  Path 2 [Cost: 4500]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 3 [Cost: 6900]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 3100]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 4950]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 8300]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 0 (Delhi) to Node 13 (Haryana):
+  Path 1 [Cost: 3700]: Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 4350]: Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+  Path 3 [Cost: 5600]: Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 2 (Karnataka):
+  Path 1 [Cost: 1000]: Node 1(Maharashtra) -> Node 2(Karnataka)
+  Path 2 [Cost: 2900]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 2(Karnataka)
+  Path 3 [Cost: 4900]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 2(Karnataka)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 3 (Tamil Nadu):
+  Path 1 [Cost: 1300]: Node 1(Maharashtra) -> Node 3(Tamil Nadu)
+  Path 2 [Cost: 4600]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal) -> Node 3(Tamil Nadu)
+  Path 3 [Cost: 8550]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar) -> Node 3(Tamil Nadu)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 4 (West Bengal):
+  Path 1 [Cost: 2900]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal)
+  Path 2 [Cost: 3000]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal)
+  Path 3 [Cost: 3900]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 5 (Telangana):
+  Path 1 [Cost: 1600]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana)
+  Path 2 [Cost: 4050]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana)
+  Path 3 [Cost: 4300]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 6 (Gujarat):
+  Path 1 [Cost: 2100]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat)
+  Path 2 [Cost: 4700]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 6(Gujarat)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 7 (Rajasthan):
+  Path 1 [Cost: 1450]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan)
+  Path 2 [Cost: 4200]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan)
+  Path 3 [Cost: 5350]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 2050]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 3600]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 9 (Punjab):
+  Path 1 [Cost: 2550]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 2 [Cost: 3100]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab)
+  Path 3 [Cost: 8200]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 10 (Bihar):
+  Path 1 [Cost: 3300]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+  Path 2 [Cost: 4100]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 3 [Cost: 7450]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 11 (Kerala):
+  Path 1 [Cost: 3800]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 2 [Cost: 5050]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+  Path 3 [Cost: 5700]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 2400]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 5100]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 6450]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 1 (Maharashtra) to Node 13 (Haryana):
+  Path 1 [Cost: 3000]: Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 4400]: Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+  Path 3 [Cost: 5550]: Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 3 (Tamil Nadu):
+  Path 1 [Cost: 2300]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu)
+  Path 2 [Cost: 3600]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal) -> Node 3(Tamil Nadu)
+  Path 3 [Cost: 9050]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar) -> Node 3(Tamil Nadu)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 4 (West Bengal):
+  Path 1 [Cost: 2000]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal)
+  Path 2 [Cost: 3900]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal)
+  Path 3 [Cost: 4400]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 5 (Telangana):
+  Path 1 [Cost: 600]: Node 2(Karnataka) -> Node 5(Telangana)
+  Path 2 [Cost: 4550]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana)
+  Path 3 [Cost: 5300]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 6 (Gujarat):
+  Path 1 [Cost: 2600]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat)
+  Path 2 [Cost: 3800]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal) -> Node 6(Gujarat)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 7 (Rajasthan):
+  Path 1 [Cost: 1950]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan)
+  Path 2 [Cost: 3200]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan)
+  Path 3 [Cost: 6350]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 2550]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 2600]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 9 (Punjab):
+  Path 1 [Cost: 2100]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab)
+  Path 2 [Cost: 3050]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 3 [Cost: 9200]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 10 (Bihar):
+  Path 1 [Cost: 3100]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 2 [Cost: 4300]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+  Path 3 [Cost: 7950]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 11 (Kerala):
+  Path 1 [Cost: 2800]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 2 [Cost: 5550]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+  Path 3 [Cost: 6700]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 1400]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 6100]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 6950]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 2 (Karnataka) to Node 13 (Haryana):
+  Path 1 [Cost: 2000]: Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 5400]: Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+  Path 3 [Cost: 6050]: Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 4 (West Bengal):
+  Path 1 [Cost: 1600]: Node 3(Tamil Nadu) -> Node 4(West Bengal)
+  Path 2 [Cost: 4300]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 4(West Bengal)
+  Path 3 [Cost: 9550]: Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 5 (Telangana):
+  Path 1 [Cost: 2900]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana)
+  Path 2 [Cost: 3000]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana)
+  Path 3 [Cost: 4500]: Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 5(Telangana)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 6 (Gujarat):
+  Path 1 [Cost: 3400]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 6(Gujarat)
+  Path 2 [Cost: 3400]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 7 (Rajasthan):
+  Path 1 [Cost: 2750]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan)
+  Path 2 [Cost: 4050]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan)
+  Path 3 [Cost: 7100]: Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 3350]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 5000]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 9 (Punjab):
+  Path 1 [Cost: 3850]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 2 [Cost: 4500]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab)
+  Path 3 [Cost: 6900]: Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 10 (Bihar):
+  Path 1 [Cost: 2000]: Node 3(Tamil Nadu) -> Node 10(Bihar)
+  Path 2 [Cost: 5400]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 3 [Cost: 7600]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 11 (Kerala):
+  Path 1 [Cost: 4400]: Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala)
+  Path 2 [Cost: 5100]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 3 [Cost: 7000]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 3700]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 3800]: Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 8400]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 3 (Tamil Nadu) to Node 13 (Haryana):
+  Path 1 [Cost: 3100]: Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+  Path 2 [Cost: 4300]: Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 3 [Cost: 4500]: Node 3(Tamil Nadu) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 5 (Telangana):
+  Path 1 [Cost: 1400]: Node 4(West Bengal) -> Node 5(Telangana)
+  Path 2 [Cost: 4500]: Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana)
+  Path 3 [Cost: 5050]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 6 (Gujarat):
+  Path 1 [Cost: 1800]: Node 4(West Bengal) -> Node 6(Gujarat)
+  Path 2 [Cost: 4600]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 7 (Rajasthan):
+  Path 1 [Cost: 2450]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan)
+  Path 2 [Cost: 3950]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan)
+  Path 3 [Cost: 8700]: Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 3050]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 3400]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 9 (Punjab):
+  Path 1 [Cost: 2900]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab)
+  Path 2 [Cost: 3550]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 3 [Cost: 8500]: Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 10 (Bihar):
+  Path 1 [Cost: 3600]: Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+  Path 2 [Cost: 3900]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 3 [Cost: 8450]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 11 (Kerala):
+  Path 1 [Cost: 3600]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 2 [Cost: 6000]: Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala)
+  Path 3 [Cost: 6050]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 2200]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 5400]: Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 7450]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 4 (West Bengal) to Node 13 (Haryana):
+  Path 1 [Cost: 2800]: Node 4(West Bengal) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 4700]: Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+  Path 3 [Cost: 6500]: Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 6 (Gujarat):
+  Path 1 [Cost: 3200]: Node 5(Telangana) -> Node 4(West Bengal) -> Node 6(Gujarat)
+  Path 2 [Cost: 3200]: Node 5(Telangana) -> Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 6(Gujarat)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 7 (Rajasthan):
+  Path 1 [Cost: 2550]: Node 5(Telangana) -> Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan)
+  Path 2 [Cost: 2600]: Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan)
+  Path 3 [Cost: 3850]: Node 5(Telangana) -> Node 4(West Bengal) -> Node 6(Gujarat) -> Node 7(Rajasthan)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 2000]: Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 3150]: Node 5(Telangana) -> Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 9 (Punjab):
+  Path 1 [Cost: 1500]: Node 5(Telangana) -> Node 9(Punjab)
+  Path 2 [Cost: 3650]: Node 5(Telangana) -> Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 3 [Cost: 4700]: Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 10 (Bihar):
+  Path 1 [Cost: 2500]: Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 2 [Cost: 4600]: Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala) -> Node 10(Bihar)
+  Path 3 [Cost: 4900]: Node 5(Telangana) -> Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 11 (Kerala):
+  Path 1 [Cost: 2200]: Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 2 [Cost: 4000]: Node 5(Telangana) -> Node 9(Punjab) -> Node 11(Kerala)
+  Path 3 [Cost: 4900]: Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 800]: Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 2100]: Node 5(Telangana) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 5400]: Node 5(Telangana) -> Node 9(Punjab) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 5 (Telangana) to Node 13 (Haryana):
+  Path 1 [Cost: 1400]: Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 1500]: Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+  Path 3 [Cost: 6000]: Node 5(Telangana) -> Node 2(Karnataka) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 6 (Gujarat) to Node 7 (Rajasthan):
+  Path 1 [Cost: 650]: Node 6(Gujarat) -> Node 7(Rajasthan)
+  Path 2 [Cost: 5750]: Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 2(Karnataka) -> Node 0(Delhi) -> Node 7(Rajasthan)
+--------------------------------------------------------------------------------
+Node 6 (Gujarat) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 1250]: Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 5200]: Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 6 (Gujarat) to Node 9 (Punjab):
+  Path 1 [Cost: 1750]: Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 2 [Cost: 4700]: Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 6 (Gujarat) to Node 10 (Bihar):
+  Path 1 [Cost: 5400]: Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+  Path 2 [Cost: 5700]: Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 6 (Gujarat) to Node 11 (Kerala):
+  Path 1 [Cost: 4250]: Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+  Path 2 [Cost: 5400]: Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 6 (Gujarat) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 4000]: Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 5300]: Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 6 (Gujarat) to Node 13 (Haryana):
+  Path 1 [Cost: 4600]: Node 6(Gujarat) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 4700]: Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 7 (Rajasthan) to Node 8 (Uttar Pradesh):
+  Path 1 [Cost: 600]: Node 7(Rajasthan) -> Node 8(Uttar Pradesh)
+  Path 2 [Cost: 4550]: Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab) -> Node 8(Uttar Pradesh)
+--------------------------------------------------------------------------------
+Node 7 (Rajasthan) to Node 9 (Punjab):
+  Path 1 [Cost: 1100]: Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 2 [Cost: 4050]: Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab)
+  Path 3 [Cost: 8550]: Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 7 (Rajasthan) to Node 10 (Bihar):
+  Path 1 [Cost: 4750]: Node 7(Rajasthan) -> Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+  Path 2 [Cost: 5100]: Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 3 [Cost: 8450]: Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 7 (Rajasthan) to Node 11 (Kerala):
+  Path 1 [Cost: 3600]: Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+  Path 2 [Cost: 4750]: Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 3 [Cost: 8450]: Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 7 (Rajasthan) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 3350]: Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 4700]: Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 9850]: Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 7 (Rajasthan) to Node 13 (Haryana):
+  Path 1 [Cost: 3950]: Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 4100]: Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+  Path 3 [Cost: 7150]: Node 7(Rajasthan) -> Node 6(Gujarat) -> Node 4(West Bengal) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 8 (Uttar Pradesh) to Node 9 (Punjab):
+  Path 1 [Cost: 500]: Node 8(Uttar Pradesh) -> Node 9(Punjab)
+  Path 2 [Cost: 4650]: Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 9(Punjab)
+--------------------------------------------------------------------------------
+Node 8 (Uttar Pradesh) to Node 10 (Bihar):
+  Path 1 [Cost: 4500]: Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 2 [Cost: 5350]: Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 8 (Uttar Pradesh) to Node 11 (Kerala):
+  Path 1 [Cost: 3000]: Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+  Path 2 [Cost: 5350]: Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 8 (Uttar Pradesh) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 2800]: Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 5250]: Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 8 (Uttar Pradesh) to Node 13 (Haryana):
+  Path 1 [Cost: 3400]: Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 4650]: Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 9 (Punjab) to Node 10 (Bihar):
+  Path 1 [Cost: 4000]: Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 10(Bihar)
+  Path 2 [Cost: 4900]: Node 9(Punjab) -> Node 11(Kerala) -> Node 10(Bihar)
+  Path 3 [Cost: 5850]: Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar)
+--------------------------------------------------------------------------------
+Node 9 (Punjab) to Node 11 (Kerala):
+  Path 1 [Cost: 2500]: Node 9(Punjab) -> Node 11(Kerala)
+  Path 2 [Cost: 3700]: Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 3 [Cost: 8250]: Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 9 (Punjab) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 2300]: Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 3900]: Node 9(Punjab) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 5750]: Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 9 (Punjab) to Node 13 (Haryana):
+  Path 1 [Cost: 2900]: Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 2 [Cost: 4600]: Node 9(Punjab) -> Node 11(Kerala) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+  Path 3 [Cost: 6950]: Node 9(Punjab) -> Node 8(Uttar Pradesh) -> Node 7(Rajasthan) -> Node 0(Delhi) -> Node 1(Maharashtra) -> Node 3(Tamil Nadu) -> Node 10(Bihar) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 10 (Bihar) to Node 11 (Kerala):
+  Path 1 [Cost: 2400]: Node 10(Bihar) -> Node 11(Kerala)
+  Path 2 [Cost: 3200]: Node 10(Bihar) -> Node 13(Haryana) -> Node 12(Madhya Pradesh) -> Node 11(Kerala)
+  Path 3 [Cost: 8350]: Node 10(Bihar) -> Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 0(Delhi) -> Node 7(Rajasthan) -> Node 8(Uttar Pradesh) -> Node 9(Punjab) -> Node 11(Kerala)
+--------------------------------------------------------------------------------
+Node 10 (Bihar) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 1800]: Node 10(Bihar) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 3800]: Node 10(Bihar) -> Node 11(Kerala) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 5700]: Node 10(Bihar) -> Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 10 (Bihar) to Node 13 (Haryana):
+  Path 1 [Cost: 1100]: Node 10(Bihar) -> Node 13(Haryana)
+  Path 2 [Cost: 4500]: Node 10(Bihar) -> Node 11(Kerala) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+  Path 3 [Cost: 6300]: Node 10(Bihar) -> Node 3(Tamil Nadu) -> Node 1(Maharashtra) -> Node 2(Karnataka) -> Node 5(Telangana) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 11 (Kerala) to Node 12 (Madhya Pradesh):
+  Path 1 [Cost: 1400]: Node 11(Kerala) -> Node 12(Madhya Pradesh)
+  Path 2 [Cost: 4200]: Node 11(Kerala) -> Node 10(Bihar) -> Node 13(Haryana) -> Node 12(Madhya Pradesh)
+  Path 3 [Cost: 4800]: Node 11(Kerala) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 12(Madhya Pradesh)
+--------------------------------------------------------------------------------
+Node 11 (Kerala) to Node 13 (Haryana):
+  Path 1 [Cost: 2100]: Node 11(Kerala) -> Node 12(Madhya Pradesh) -> Node 13(Haryana)
+  Path 2 [Cost: 3500]: Node 11(Kerala) -> Node 10(Bihar) -> Node 13(Haryana)
+  Path 3 [Cost: 5400]: Node 11(Kerala) -> Node 9(Punjab) -> Node 5(Telangana) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
+Node 12 (Madhya Pradesh) to Node 13 (Haryana):
+  Path 1 [Cost: 700]: Node 12(Madhya Pradesh) -> Node 13(Haryana)
+  Path 2 [Cost: 2200]: Node 12(Madhya Pradesh) -> Node 5(Telangana) -> Node 13(Haryana)
+  Path 3 [Cost: 4900]: Node 12(Madhya Pradesh) -> Node 11(Kerala) -> Node 10(Bihar) -> Node 13(Haryana)
+--------------------------------------------------------------------------------
